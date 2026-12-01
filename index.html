@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PRINTSPACE.KZ — Басып шығару және дизайн / Печать и дизайн</title>
+  <meta name="description" content="PRINTSPACE.KZ — Түркістан: фото басып шығару, түптеу, шақыру билеттері, стикерлер, жеке дизайн.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container header-in">
+    <a href="#top" class="logo">PRINT<span>SPACE</span>.KZ</a>
+    <nav class="nav" id="nav">
+      <a href="#catalog" data-i18n="nav_catalog"></a>
+      <a href="#about" data-i18n="nav_about"></a>
+      <a href="#contacts" data-i18n="nav_contacts"></a>
+    </nav>
+    <div class="header-actions">
+      <div class="lang">
+        <button data-lang="kk" class="active">ҚАЗ</button>
+        <button data-lang="ru">РУС</button>
+      </div>
+      <button class="cart-btn" id="openCart" aria-label="Cart">🛒 <span id="cartCount">0</span></button>
+      <button class="burger" id="burger" aria-label="Menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="container hero-in">
+      <div>
+        <h1 data-i18n="hero_title"></h1>
+        <p data-i18n="hero_text"></p>
+        <div class="hero-btns">
+          <a href="#catalog" class="btn" data-i18n="hero_btn1"></a>
+          <a href="#contacts" class="btn btn-outline" data-i18n="hero_btn2"></a>
+        </div>
+      </div>
+      <div class="hero-art">🖨️</div>
+    </div>
+  </section>
+
+  <section class="features container">
+    <div class="feature"><b>🎯</b><span data-i18n="f1"></span></div>
+    <div class="feature"><b>✨</b><span data-i18n="f2"></span></div>
+    <div class="feature"><b>🎨</b><span data-i18n="f3"></span></div>
+    <div class="feature"><b>🤝</b><span data-i18n="f4"></span></div>
+  </section>
+
+  <section class="section container" id="catalog">
+    <h2 data-i18n="catalog_title"></h2>
+    <div class="filters" id="filters"></div>
+    <div class="grid" id="products"></div>
+  </section>
+
+  <section class="section about" id="about">
+    <div class="container">
+      <h2 data-i18n="about_title"></h2>
+      <p data-i18n="about_text"></p>
+    </div>
+  </section>
+
+  <section class="section container" id="contacts">
+    <h2 data-i18n="contacts_title"></h2>
+    <div class="contacts">
+      <a class="contact-card" href="https://wa.me/77775413011" target="_blank" rel="noopener">
+        <b>WhatsApp</b><span>+7 777 541 30 11</span>
+      </a>
+      <a class="contact-card" href="https://www.instagram.com/printspace_kz" target="_blank" rel="noopener">
+        <b>Instagram</b><span>@printspace_kz</span>
+      </a>
+      <div class="contact-card">
+        <b data-i18n="city_label"></b><span data-i18n="city"></span>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">© 2026 PRINTSPACE.KZ — <span data-i18n="slogan"></span></div>
+</footer>
+
+<!-- Себет / Корзина -->
+<div class="overlay" id="overlay"></div>
+<aside class="cart" id="cart">
+  <div class="cart-head">
+    <h3 data-i18n="cart_title"></h3>
+    <button id="closeCart" aria-label="Close">✕</button>
+  </div>
+  <div class="cart-items" id="cartItems"></div>
+  <form class="cart-form" id="orderForm">
+    <input type="text" id="cName" data-i18n-ph="ph_name" required>
+    <input type="tel" id="cPhone" data-i18n-ph="ph_phone" required>
+    <textarea id="cComment" rows="2" data-i18n-ph="ph_comment"></textarea>
+    <button type="submit" class="btn btn-wa" data-i18n="order_btn"></button>
+    <small data-i18n="order_hint"></small>
+  </form>
+</aside>
+
+<script src="script.js"></script>
+</body>
+</html>
